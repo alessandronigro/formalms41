@@ -1,0 +1,1 @@
+SELECT ft.id_common, ft.type_field, tft.type_file, tft.type_class, gft.mandatory  FROM ( %adm_field AS ft  JOIN %adm_field_type AS tft )  JOIN %adm_group_fields AS gft WHERE ft.lang_code = 'italian'	 AND ft.type_field = tft.type_field   AND ft.id_common = gft.id_field   AND gft.idst IN ('15419','2','5','6','11947','15295','15290','2')

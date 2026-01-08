@@ -1,0 +1,147 @@
+[2026-01-03 05:10:29] --- Starting Database Maintenance Check ---
+[2026-01-03 05:10:29] Checking Server: 10.0.0.1
+[2026-01-03 05:10:29]   > Processing database: 1fragency
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: fadassiac
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: fadavvocati
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: fatturenew
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: formazionecondo
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: formazionecondorb
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: formazionein
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: newformazione
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: rbacademy
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: rbamministratore
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: rbbroker
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: staging
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: stagingrbacademy
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29] Checking Server: 10.0.0.2
+[2026-01-03 05:10:29]   > Processing database: efadnovastudia
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: formatest
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: novastudia
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: onezone_produzione
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29] Checking Server: 10.0.0.3
+[2026-01-03 05:10:29]   > Processing database: forma4
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: newformazionein
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: rb60h
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: userdb
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29]   > Processing database: wpacquisti
+[2026-01-03 05:10:29]     Status: OK (Checked & Optimized)
+[2026-01-03 05:10:29] --- Database Maintenance Completed ---
+[2026-01-04 02:30:01] --- Starting Database Maintenance Check ---
+[2026-01-04 02:30:01] --- Starting Database Maintenance Check ---
+[2026-01-04 02:30:01] Checking Server: 10.0.0.1
+[2026-01-04 02:30:01] Checking Server: 10.0.0.1
+[2026-01-04 02:30:01]   > Processing database: 1fragency
+[2026-01-04 02:30:01]   > Processing database: 1fragency
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: fadassiac
+[2026-01-04 02:30:01]   > Processing database: fadassiac
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: fadavvocati
+[2026-01-04 02:30:01]   > Processing database: fadavvocati
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: fatturenew
+[2026-01-04 02:30:01]   > Processing database: fatturenew
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: formazionecondo
+[2026-01-04 02:30:01]   > Processing database: formazionecondo
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: formazionecondorb
+[2026-01-04 02:30:01]   > Processing database: formazionecondorb
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: formazionein
+[2026-01-04 02:30:01]   > Processing database: formazionein
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: newformazione
+[2026-01-04 02:30:01]   > Processing database: newformazione
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: rbacademy
+[2026-01-04 02:30:01]   > Processing database: rbacademy
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: rbamministratore
+[2026-01-04 02:30:01]   > Processing database: rbamministratore
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: rbbroker
+[2026-01-04 02:30:01]   > Processing database: rbbroker
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: staging
+[2026-01-04 02:30:01]   > Processing database: staging
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: stagingrbacademy
+[2026-01-04 02:30:01]   > Processing database: stagingrbacademy
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01] Checking Server: 10.0.0.2
+[2026-01-04 02:30:01] Checking Server: 10.0.0.2
+[2026-01-04 02:30:01]   > Processing database: efadnovastudia
+[2026-01-04 02:30:01]   > Processing database: efadnovastudia
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: formatest
+[2026-01-04 02:30:01]   > Processing database: formatest
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:01]   > Processing database: novastudia
+[2026-01-04 02:30:01]   > Processing database: novastudia
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02]   > Processing database: onezone_produzione
+[2026-01-04 02:30:02]   > Processing database: onezone_produzione
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02] Checking Server: 10.0.0.3
+[2026-01-04 02:30:02] Checking Server: 10.0.0.3
+[2026-01-04 02:30:02]   > Processing database: forma4
+[2026-01-04 02:30:02]   > Processing database: forma4
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02]   > Processing database: newformazionein
+[2026-01-04 02:30:02]   > Processing database: newformazionein
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02]   > Processing database: rb60h
+[2026-01-04 02:30:02]   > Processing database: rb60h
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02]   > Processing database: userdb
+[2026-01-04 02:30:02]   > Processing database: userdb
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02]   > Processing database: wpacquisti
+[2026-01-04 02:30:02]   > Processing database: wpacquisti
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02]     Status: OK (Checked & Optimized)
+[2026-01-04 02:30:02] --- Database Maintenance Completed ---
+[2026-01-04 02:30:02] --- Database Maintenance Completed ---

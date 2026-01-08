@@ -1,0 +1,1 @@
+Impossibile ottenere la lista file remota (verifica Firewall/NAT).

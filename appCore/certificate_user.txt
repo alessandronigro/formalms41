@@ -1,0 +1,100 @@
+36->Indirizzo
+37->Cap
+38->Regione
+39->Provincia
+40->Comune
+26->Password
+32->aula
+20->Telefono
+23->Codice Fiscale
+24->Indirizzo Email
+31->PEC
+11->Ragione Sociale
+12->Sede
+16->Residenza
+13->P.I./C.F.
+14->Cellulare
+15->Indirizzo Email
+35->Pec Fattura
+34->Codice Destinatario
+21->Società  di appartenenza
+25->Convenzione
+30->Intermediadaily
+29->Sezione
+27->socio
+28->nassociato
+36->
+37->
+38->
+39->
+40->
+26->
+32->
+20->
+23->
+24->
+31->
+11->
+12->
+16->
+13->
+14->
+15->
+35->
+34->
+21->
+25->
+30->
+29->
+27->
+28->
+36->
+37->
+38->
+39->
+40->
+26->
+32->
+20->
+23->
+24->
+31->
+11->
+12->
+16->
+13->
+14->
+15->
+35->
+34->
+21->
+25->
+30->
+29->
+27->
+28->
+36->Via Marsala,20, 20
+37->40026
+38->
+39->BO
+40->
+26->wfcqac
+32->
+20->3337433153
+23->NGRLSN78M15I862J
+24->alessandro.nigro78@gmail.com
+31->
+11->Alessandro NIGRO
+12->Via Marsala,20, 20 40026 Imola  BO
+16->Imola
+13->ngrlsn78m15i862j
+14->3337433153
+15->ALESSANDRO.NIGRO78@GMAIL.COM
+35->0
+34->
+21->Alessandro NIGRO
+25->RB INTERMEDIARI
+30->
+29->
+27->
+28->
